@@ -49,7 +49,7 @@ logging.basicConfig(level=logging.DEBUG)
 #     subscription_key=SUBSCRIPTION_KEY, endpoint=ENDPOINT
 # )
 from openai import OpenAI
-api_key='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'
+api_key='type here'
 client = OpenAI(api_key=api_key)
 
 
